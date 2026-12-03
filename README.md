@@ -6,16 +6,17 @@
 
   [![Live Production Observatory](https://img.shields.io/badge/Live_Observatory-yuzbaan.pages.dev-F59E0B?style=for-the-badge&logo=cloudflare&logoColor=white)](https://yuzbaan.pages.dev/?lang=en)
   [![Release v1.0.0](https://img.shields.io/badge/Release-v1.0.0-10B981?style=for-the-badge&logo=github&logoColor=white)](https://github.com/fazeli1977-dot/yuzbaan/releases/tag/v1.0.0)
-  [![IUCN Red List](https://img.shields.io/badge/IUCN_Red_List-CR_C2a(i)%3B_D-DC2626?style=for-the-badge)](https://doi.org/10.2305/IUCN.UK.2008.RLTS.T220A13035342.en)
+  [![IUCN Red List](https://img.shields.io/badge/IUCN_Red_List-CR_C2a%28i%29%3B_D-DC2626?style=for-the-badge)](https://doi.org/10.2305/IUCN.UK.2008.RLTS.T220A13035342.en)
   [![Zero Mock Charter](https://img.shields.io/badge/Charter-0%25_Mock_Data-0EA5E9?style=for-the-badge)](#2-the-six-clause-zero-mock-scientific-data-charter)
   <br />
   [![Geo-Privacy](https://img.shields.io/badge/Geo--Privacy-0.2%C2%B0_IUCN_Grid-14B8A6?style=flat-square)](./SECURITY.md)
-  [![Bilingual](https://img.shields.io/badge/i18n-English_%7C_%D9%81%D8%A7%D8%B1%D8%B3%DB%8C_(RTL)-6366F1?style=flat-square)](https://yuzbaan.pages.dev/?lang=fa)
+  [![Bilingual](https://img.shields.io/badge/i18n-English_%7C_%D9%81%D8%A7%D8%B1%D8%B3%DB%8C_%28RTL%29-6366F1?style=flat-square)](https://yuzbaan.pages.dev/?lang=fa)
   [![Offline PWA](https://img.shields.io/badge/PWA-SHA--256_Offline_Ready-8B5CF6?style=flat-square)](#48-offline-first-field-pwa-console--zero-location-android-suite)
   [![License: MIT](https://img.shields.io/badge/License-MIT-22C55E?style=flat-square)](./LICENSE)
   [![Citation CFF](https://img.shields.io/badge/Cite-CITATION.cff-EC4899?style=flat-square)](./CITATION.cff)
+  [![Sponsor YuzBaan](https://img.shields.io/badge/Sponsor-Support_YuzBaan-DB2777?style=flat-square&logo=githubsponsors&logoColor=white)](./SUPPORT.md)
 
-  **[Launch Live Observatory (English)](https://yuzbaan.pages.dev/?lang=en)** • **[Launch Live Observatory (Persian / فارسی)](https://yuzbaan.pages.dev/?lang=fa)** • **[Architecture](#3-system-provenance--anti-poaching-architecture)** • **[Visual Tour](#4-visual-observatory-tour-v100)** • **[Geo-Privacy Policy](./SECURITY.md)** • **[Contribute](./CONTRIBUTING.md)** • **[Cite YuzBaan](./CITATION.cff)**
+  **[Launch Live Observatory (English)](https://yuzbaan.pages.dev/?lang=en)** • **[Launch Live Observatory (Persian / فارسی)](https://yuzbaan.pages.dev/?lang=fa)** • **[Architecture](#3-system-provenance--anti-poaching-architecture)** • **[Visual Tour](#4-visual-observatory-tour-v100)** • **[Geo-Privacy Policy](./SECURITY.md)** • **[Sponsor & Grants](./SUPPORT.md)** • **[Cite YuzBaan](./CITATION.cff)**
 </div>
 
 ---
@@ -151,16 +152,30 @@ Per Farhadinia et al. (`2017`, `DOI: 10.1007/s10531-017-1298-8`), Wikidata `P625
 
 ---
 
-## 9. Designer, Architect & Citation
+## 9. Sponsorship, Conservation Grants & Open-Source Backing
+
+**YuzBaan** is maintained as a free, zero-paywall public observatory for conservation researchers, wildlife practitioners, students, and educators. Financial backing directly funds edge infrastructure uptime, continuous API schema verification across all nine scientific registries, verified protected-habitat cartography, and offline field PWA releases.
+
+| Backing Channel | Scope & Mechanism | How to Proceed |
+| :--- | :--- | :--- |
+| **Institutional Grants & NGOs** | Conservation technology grants, academic fellowships, custom WebGIS/EO research collaborations, and formal invoicing | Email **[alirezafazeli@live.com](mailto:alirezafazeli@live.com?subject=%5BYuzBaan%20Sponsorship%20%2F%20Grant%5D%20Inquiry)** or connect on **[LinkedIn](https://www.linkedin.com/in/alireza-fazeli-sani-a7b41644/)** |
+| **Direct Open-Source Backing (`USDC`)** | **`USDC`** (preferred) or `ETH` / `MATIC` on **Base · Arbitrum · Polygon · Ethereum Mainnet** | EVM Wallet (`MetaMask`):<br />`0xf3ddb743b4f1BD8b59Bf5Bf22905555Fe5c4B7C1` |
+
+> **Full Prospectus & Scientific Independence Guarantee:** See [**`SUPPORT.md`**](./SUPPORT.md) for transfer details, sponsor recognition in this repository, and our strict guarantee that YuzBaan's **Six-Clause Zero Mock Charter** and **IUCN SSC `0.2°` Geo-Privacy** remain 100% independent of funding sources.
+
+---
+
+## 10. Designer, Architect & Citation
 
 - **Designer, Software Architect & Creator:** **Alireza Fazeli Sani**
 - **Live Production Platform:** [https://yuzbaan.pages.dev/?lang=en](https://yuzbaan.pages.dev/?lang=en)
 - **Email:** `alirezafazeli@live.com`
 - **GitHub:** [@fazeli1977-dot](https://github.com/fazeli1977-dot)
 - **LinkedIn:** [alireza-fazeli-sani-a7b41644](https://www.linkedin.com/in/alireza-fazeli-sani-a7b41644/)
+- **Sponsorship & Research Grants:** See [`SUPPORT.md`](./SUPPORT.md) or click the **Sponsor** button at the top of this repository.
 - **Scholarly Citation:** Machine-readable Citation File Format (`1.2.0`) metadata is provided in [`CITATION.cff`](./CITATION.cff).
 - **Security & Wildlife Geo-Privacy Policy:** See [`SECURITY.md`](./SECURITY.md) — **never** post un-obscured field coordinates, camera-trap locations, or denning sites in public issues or discussions.
-- **Showcase Documentation & Media Notice:** Public documentation, architectural schematics, and emblem assets in this showcase repository are provided under [`LICENSE`](./LICENSE); upstream scientific datasets and Creative Commons media retain their respective source attributions and licenses.
+- **Showcase Documentation & Media Notice:** Public documentation, architectural schematics, and emblem assets in this showcase repository are provided under [`LICENSE`](./LICENSE); upstream scientific datasets and Creative Commons media retain their respective source attributions and licenses ([`NOTICE.md`](./NOTICE.md) · [`CONTRIBUTING.md`](./CONTRIBUTING.md)).
 
 <details>
 <summary><strong>Quick-Copy BibTeX Citation (<code>v1.0.0</code>)</strong></summary>
@@ -177,5 +192,3 @@ Per Farhadinia et al. (`2017`, `DOI: 10.1007/s10531-017-1298-8`), Wikidata `P625
 }
 ```
 </details>
-
-- **Upstream Attributions & Scope:** See [`NOTICE.md`](./NOTICE.md) and [`CONTRIBUTING.md`](./CONTRIBUTING.md).

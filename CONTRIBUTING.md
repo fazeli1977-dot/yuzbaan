@@ -28,3 +28,6 @@ YuzBaan renders reserve polygons strictly from verified **OpenStreetMap (`OSM`)*
 ### C. Live Platform, WebGIS, Offline PWA & Bilingual UI Feedback
 To report rendering bugs, RTL/LTR typography issues, Service Worker offline caching edge cases, or upstream API schema changes on **[yuzbaan.pages.dev](https://yuzbaan.pages.dev/?lang=en)**:
 - Open a **Live Platform / WebGIS Bug Report** issue including browser/OS version, active language (`en` or `fa`), module name, and console/network diagnostics.
+
+### D. Sponsorship & Conservation Grants
+To support YuzBaan's public infrastructure, API maintenance, or research roadmaps through institutional grants or open-source backing, see [`SUPPORT.md`](./SUPPORT.md).

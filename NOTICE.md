@@ -3,7 +3,7 @@
 **YuzBaan (`v1.0.0`) — Asiatic Cheetah Scientific Observatory (*Acinonyx jubatus venaticus*)**
 
 ## 1. Public Showcase Scope
-This public repository (`fazeli1977-dot/yuzbaan`) provides the official open documentation, vector system architecture schematics, machine-readable scholarly citation metadata (`CITATION.cff`), wildlife geo-privacy policy (`SECURITY.md`), and verified visual observatory tour for **YuzBaan (`v1.0.0`)**, released under the [MIT License](./LICENSE).
+This public repository (`fazeli1977-dot/yuzbaan`) provides the official open documentation, vector system architecture schematics, machine-readable scholarly citation metadata (`CITATION.cff`), wildlife geo-privacy policy (`SECURITY.md`), sponsorship & grant prospectus (`SUPPORT.md`), and verified visual observatory tour for **YuzBaan (`v1.0.0`)**, released under the [MIT License](./LICENSE).
 
 To protect edge deployment infrastructure and uphold strict IUCN SSC anti-poaching spatial governance, the production application source tree is maintained in a private core repository while the full bilingual interactive platform is freely accessible at **[yuzbaan.pages.dev](https://yuzbaan.pages.dev/?lang=en)**.
 
