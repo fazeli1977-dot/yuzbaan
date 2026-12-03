@@ -1,0 +1,42 @@
+name: "Scientific Literature, Taxonomy or Habitat Feedback"
+description: "Suggest a peer-reviewed DOI, verified OSM/Wikidata reserve relation, or bilingual taxonomic refinement"
+title: "[Science]: "
+labels: ["scientific-review", "documentation"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for helping strengthen **YuzBaan (`v1.0.0`)**. Per the **Six-Clause Zero Mock Charter**, all biological, demographic, and spatial updates require verifiable primary provenance (`DOI`, `GBIF`, `IUCN`, `Wikidata`, or `OSM`).
+  - type: dropdown
+    id: domain
+    attributes:
+      label: "Scientific Domain"
+      options:
+        - "Peer-Reviewed Publication (DOI)"
+        - "Protected Reserve Geometry (OSM Relation / Wikidata QID)"
+        - "Taxonomic / Conservation Registry Metadata"
+        - "Bilingual Terminology (English / Persian)"
+    validations:
+      required: true
+  - type: input
+    id: reference
+    attributes:
+      label: "Primary Citation DOI or Registry URI"
+      description: "Provide the clickable DOI (e.g., 10.1007/s10531-017-1298-8), Wikidata QID, or OSM Relation ID"
+      placeholder: "https://doi.org/..."
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: "Empirical Summary & Proposed Addition"
+      description: "Describe the verified metric, survey window, or metadata update."
+    validations:
+      required: true
+  - type: checkboxes
+    id: geoprivacy
+    attributes:
+      label: "Mandatory IUCN SSC Anti-Poaching Geo-Privacy Check"
+      options:
+        - label: "I confirm this submission contains ZERO un-obscured cheetah GPS sightings, camera-trap stations, waterholes, or denning locations."
+          required: true

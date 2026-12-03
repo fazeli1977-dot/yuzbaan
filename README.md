@@ -1,15 +1,21 @@
 <div align="center">
-  <img src="./assets/yuzbaan-emblem.svg" alt="YuzBaan Emblem" width="112" height="112" />
+  <img src="./assets/yuzbaan-emblem.svg" alt="YuzBaan Emblem" width="116" height="116" />
 
   # YuzBaan (`v1.0.0`)
   **Scientific Habitat, Telemetry, Genomics & Conservation Observatory for the Critically Endangered Asiatic Cheetah (*Acinonyx jubatus venaticus*)**
 
   [![Live Production Observatory](https://img.shields.io/badge/Live_Observatory-yuzbaan.pages.dev-F59E0B?style=for-the-badge&logo=cloudflare&logoColor=white)](https://yuzbaan.pages.dev/?lang=en)
-  [![Version](https://img.shields.io/badge/Release-v1.0.0-10B981?style=for-the-badge)](https://github.com/fazeli1977-dot/yuzbaan/releases)
+  [![Release v1.0.0](https://img.shields.io/badge/Release-v1.0.0-10B981?style=for-the-badge&logo=github&logoColor=white)](https://github.com/fazeli1977-dot/yuzbaan/releases/tag/v1.0.0)
   [![IUCN Red List](https://img.shields.io/badge/IUCN_Red_List-CR_C2a(i)%3B_D-DC2626?style=for-the-badge)](https://doi.org/10.2305/IUCN.UK.2008.RLTS.T220A13035342.en)
-  [![Zero Mock Charter](https://img.shields.io/badge/Scientific_Charter-0%25_Mock_Data-0EA5E9?style=for-the-badge)](#2-the-six-clause-zero-mock-scientific-data-charter)
+  [![Zero Mock Charter](https://img.shields.io/badge/Charter-0%25_Mock_Data-0EA5E9?style=for-the-badge)](#2-the-six-clause-zero-mock-scientific-data-charter)
+  <br />
+  [![Geo-Privacy](https://img.shields.io/badge/Geo--Privacy-0.2%C2%B0_IUCN_Grid-14B8A6?style=flat-square)](./SECURITY.md)
+  [![Bilingual](https://img.shields.io/badge/i18n-English_%7C_%D9%81%D8%A7%D8%B1%D8%B3%DB%8C_(RTL)-6366F1?style=flat-square)](https://yuzbaan.pages.dev/?lang=fa)
+  [![Offline PWA](https://img.shields.io/badge/PWA-SHA--256_Offline_Ready-8B5CF6?style=flat-square)](#48-offline-first-field-pwa-console--zero-location-android-suite)
+  [![License: MIT](https://img.shields.io/badge/License-MIT-22C55E?style=flat-square)](./LICENSE)
+  [![Citation CFF](https://img.shields.io/badge/Cite-CITATION.cff-EC4899?style=flat-square)](./CITATION.cff)
 
-  **[Launch Live Observatory (English)](https://yuzbaan.pages.dev/?lang=en)** • **[Launch Live Observatory (Persian / فارسی)](https://yuzbaan.pages.dev/?lang=fa)** • **[Architecture](#3-system-provenance--anti-poaching-architecture)** • **[Visual Tour](#4-visual-observatory-tour-v100)** • **[Cite YuzBaan](./CITATION.cff)**
+  **[Launch Live Observatory (English)](https://yuzbaan.pages.dev/?lang=en)** • **[Launch Live Observatory (Persian / فارسی)](https://yuzbaan.pages.dev/?lang=fa)** • **[Architecture](#3-system-provenance--anti-poaching-architecture)** • **[Visual Tour](#4-visual-observatory-tour-v100)** • **[Geo-Privacy Policy](./SECURITY.md)** • **[Contribute](./CONTRIBUTING.md)** • **[Cite YuzBaan](./CITATION.cff)**
 </div>
 
 ---
@@ -155,3 +161,21 @@ Per Farhadinia et al. (`2017`, `DOI: 10.1007/s10531-017-1298-8`), Wikidata `P625
 - **Scholarly Citation:** Machine-readable Citation File Format (`1.2.0`) metadata is provided in [`CITATION.cff`](./CITATION.cff).
 - **Security & Wildlife Geo-Privacy Policy:** See [`SECURITY.md`](./SECURITY.md) — **never** post un-obscured field coordinates, camera-trap locations, or denning sites in public issues or discussions.
 - **Showcase Documentation & Media Notice:** Public documentation, architectural schematics, and emblem assets in this showcase repository are provided under [`LICENSE`](./LICENSE); upstream scientific datasets and Creative Commons media retain their respective source attributions and licenses.
+
+<details>
+<summary><strong>Quick-Copy BibTeX Citation (<code>v1.0.0</code>)</strong></summary>
+
+```bibtex
+@software{fazeli_sani_2026_yuzbaan,
+  author       = {Fazeli Sani, Alireza},
+  title        = {{YuzBaan: Scientific Habitat, Telemetry, Genomics \& Conservation Observatory for the Critically Endangered Asiatic Cheetah (Acinonyx jubatus venaticus)}},
+  version      = {1.0.0},
+  year         = {2026},
+  month        = dec,
+  url          = {https://yuzbaan.pages.dev/?lang=en},
+  note         = {Public showcase and citation registry: https://github.com/fazeli1977-dot/yuzbaan}
+}
+```
+</details>
+
+- **Upstream Attributions & Scope:** See [`NOTICE.md`](./NOTICE.md) and [`CONTRIBUTING.md`](./CONTRIBUTING.md).

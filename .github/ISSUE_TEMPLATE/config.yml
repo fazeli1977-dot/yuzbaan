@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: "Launch Live YuzBaan Observatory (English / Persian)"
+    url: "https://yuzbaan.pages.dev/?lang=en"
+    about: "Open the live bilingual Asiatic Cheetah WebGIS, Telemetry & Genomics PWA"
+  - name: "Private Security & Wildlife Geo-Privacy Disclosure"
+    url: "https://github.com/fazeli1977-dot/yuzbaan/security/policy"
+    about: "Report security vulnerabilities or geo-privacy bypasses privately per SECURITY.md (never post raw wildlife coordinates)"

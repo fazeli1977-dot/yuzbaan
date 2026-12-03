@@ -1,0 +1,41 @@
+name: "Live Platform, WebGIS or Offline PWA Bug Report"
+description: "Report a technical issue on yuzbaan.pages.dev (GIS layers, live API probes, SVG charts, or offline PWA)"
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: dropdown
+    id: module
+    attributes:
+      label: "Affected Observatory Module"
+      options:
+        - "Overview & Live 9-API Verifier"
+        - "Scientific Leaflet GIS Map (0.2-deg Grid)"
+        - "Demographic & Mortality SVG Analytics"
+        - "Protected Habitat Dossiers & Open-Meteo Telemetry"
+        - "Multi-Engine Scholarly Literature Explorer"
+        - "Evolutionary Genomics, Diet & Wikimedia Gallery"
+        - "Offline PWA Console & Android Package"
+        - "Bilingual RTL/LTR or Theme Switching"
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: "Browser, OS & Active Locale"
+      placeholder: "e.g., Chrome 131 on Windows 11, English (LTR)"
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: "Reproduction Steps & Observed Behavior"
+      description: "Describe what happened, including any HTTP status or console error messages."
+    validations:
+      required: true
+  - type: checkboxes
+    id: geoprivacy
+    attributes:
+      label: "Mandatory Geo-Privacy Check"
+      options:
+        - label: "I confirm this report contains ZERO sensitive wildlife GPS coordinates or security exploit payloads (report security issues privately per SECURITY.md)."
+          required: true
