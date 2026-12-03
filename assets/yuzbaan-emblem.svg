@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" fill="none">
+  <defs>
+    <linearGradient id="ybAmber" x1="16" y1="14" x2="104" y2="106" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FBBF24" />
+      <stop offset="55%" stop-color="#F59E0B" />
+      <stop offset="100%" stop-color="#B45309" />
+    </linearGradient>
+  </defs>
+  <rect x="6" y="6" width="108" height="108" rx="26" fill="#0C1117" stroke="url(#ybAmber)" stroke-width="3" />
+  <circle cx="60" cy="60" r="42" stroke="#F59E0B" stroke-opacity="0.24" stroke-width="1.5" stroke-dasharray="4 4" />
+  <!-- Stylized Asiatic Cheetah cranial shield & distinctive malar tear-streaks -->
+  <path
+    d="M36 42L29 28L45 34C50 31.5 55 30.5 60 30.5C65 30.5 70 31.5 75 34L91 28L84 42C88.5 48.5 90 57 87.5 66.5C84.5 78 74.5 88.5 60 92C45.5 88.5 35.5 78 32.5 66.5C30 57 31.5 48.5 36 42Z"
+    fill="url(#ybAmber)"
+    fill-opacity="0.14"
+    stroke="url(#ybAmber)"
+    stroke-width="3"
+    stroke-linejoin="round"
+  />
+  <!-- Eyes -->
+  <path d="M42 53L51 56L44 59Z" fill="#FBBF24" />
+  <path d="M78 53L69 56L76 59Z" fill="#FBBF24" />
+  <!-- Characteristic malar tear marks (خط اشک یوزپلنگ آسیایی) -->
+  <path d="M47 58C45 65 45.5 73 50 79" stroke="#FBBF24" stroke-width="3.2" stroke-linecap="round" />
+  <path d="M73 58C75 65 74.5 73 70 79" stroke="#FBBF24" stroke-width="3.2" stroke-linecap="round" />
+  <!-- Nasal bridge & muzzle -->
+  <path d="M55 71H65L60 76.5Z" fill="#F59E0B" />
+  <path d="M60 76.5V82M60 82L54 85M60 82L66 85" stroke="#FBBF24" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+  <!-- Cranial spots -->
+  <circle cx="53" cy="41" r="1.8" fill="#FBBF24" />
+  <circle cx="60" cy="39" r="2" fill="#FBBF24" />
+  <circle cx="67" cy="41" r="1.8" fill="#FBBF24" />
+</svg>

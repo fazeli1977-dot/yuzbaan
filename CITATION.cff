@@ -1,0 +1,147 @@
+cff-version: 1.2.0
+message: "If you use YuzBaan in conservation research, biodiversity informatics, GIS analysis, or scientific education, please cite both this software observatory and the primary peer-reviewed literature listed in references."
+title: "YuzBaan (یوزبان): Bilingual Offline-Capable Scientific Observatory for the Critically Endangered Asiatic Cheetah (Acinonyx jubatus venaticus)"
+type: software
+version: "1.0.0"
+date-released: "2026-12-03"
+license: MIT
+repository-code: "https://github.com/fazeli1977-dot/yuzbaan"
+url: "https://yuzbaan.pages.dev"
+authors:
+  - family-names: "Fazeli Sani"
+    given-names: "Alireza"
+    email: "alirezafazeli@live.com"
+    alias: "fazeli1977-dot"
+keywords:
+  - "asiatic-cheetah"
+  - "acinonyx-jubatus-venaticus"
+  - "conservation-informatics"
+  - "biodiversity-gis"
+  - "geo-privacy"
+  - "iran-wildlife"
+  - "scientific-observatory"
+  - "pwa"
+abstract: >-
+  YuzBaan (v1.0.0) is an open-source, bilingual (Persian/English), offline-capable
+  Progressive Web Application (PWA) and conservation informatics observatory dedicated
+  to the Critically Endangered Asiatic cheetah (Acinonyx jubatus venaticus), surviving
+  in the wild exclusively in Iran. Built under a strict Six-Clause Zero Mock Scientific
+  Data Charter, YuzBaan integrates nine keyless authoritative APIs (GBIF, iNaturalist,
+  Crossref, Europe PMC, OpenAlex, Wikidata, Wikimedia Commons, OpenStreetMap Nominatim,
+  and Open-Meteo) with mandatory IUCN SSC anti-poaching spatial coarsening (0.2-degree
+  grid) and EXIF GPS metadata sanitization.
+references:
+  - type: article
+    title: "Acinonyx jubatus ssp. venaticus — The IUCN Red List of Threatened Species"
+    authors:
+      - family-names: "Jowkar"
+        given-names: "H."
+      - family-names: "Hunter"
+        given-names: "L."
+      - family-names: "Ziaie"
+        given-names: "H."
+      - family-names: "Marker"
+        given-names: "L."
+      - family-names: "Breitenmoser-Würsten"
+        given-names: "C."
+      - family-names: "Durant"
+        given-names: "S."
+    year: 2008
+    journal: "IUCN Red List of Threatened Species"
+    doi: "10.2305/IUCN.UK.2008.RLTS.T220A13035342.en"
+    url: "https://doi.org/10.2305/IUCN.UK.2008.RLTS.T220A13035342.en"
+  - type: article
+    title: "The critically endangered Asiatic cheetah Acinonyx jubatus venaticus in Iran: a review of recent distribution, and conservation status"
+    authors:
+      - family-names: "Farhadinia"
+        given-names: "Mohammad S."
+      - family-names: "Hunter"
+        given-names: "Luke T. B."
+      - family-names: "Jourabchian"
+        given-names: "Alireza"
+      - family-names: "Hosseini-Zavarei"
+        given-names: "Farshid"
+      - family-names: "Akbari"
+        given-names: "Hassan"
+      - family-names: "Ziaie"
+        given-names: "Hooshang"
+      - family-names: "Schaller"
+        given-names: "George B."
+      - family-names: "Jowkar"
+        given-names: "Houman"
+    year: 2017
+    journal: "Biodiversity and Conservation"
+    doi: "10.1007/s10531-017-1298-8"
+    url: "https://doi.org/10.1007/s10531-017-1298-8"
+  - type: article
+    title: "Genomic analyses show extremely perilous conservation status of African and Asiatic cheetahs (Acinonyx jubatus)"
+    authors:
+      - family-names: "Prost"
+        given-names: "Stefan"
+      - family-names: "Machado"
+        given-names: "Ana P."
+      - family-names: "Zumbroich"
+        given-names: "Julia"
+      - family-names: "Preier"
+        given-names: "Lisa"
+      - family-names: "Mahtani-Williams"
+        given-names: "Sarita"
+      - family-names: "Meissner"
+        given-names: "Rene"
+      - family-names: "Guschanski"
+        given-names: "Katerina"
+      - family-names: "Breitenmoser-Würsten"
+        given-names: "Christine"
+      - family-names: "Walzer"
+        given-names: "Chris"
+      - family-names: "Burger"
+        given-names: "Pamela A."
+    year: 2022
+    journal: "Molecular Ecology"
+    doi: "10.1111/mec.16577"
+    url: "https://doi.org/10.1111/mec.16577"
+  - type: article
+    title: "Assessing Asiatic cheetah's individual diet using metabarcoding and its implication for conservation"
+    authors:
+      - family-names: "Khalatbari"
+        given-names: "Leili"
+      - family-names: "Yusefi"
+        given-names: "Gholam Hosein"
+      - family-names: "Martínez-Freiría"
+        given-names: "Fernando"
+      - family-names: "Jowkar"
+        given-names: "Houman"
+      - family-names: "Brito"
+        given-names: "José Carlos"
+    year: 2022
+    journal: "Scientific Reports"
+    doi: "10.1038/s41598-022-15065-1"
+    url: "https://doi.org/10.1038/s41598-022-15065-1"
+  - type: article
+    title: "The global decline of cheetah Acinonyx jubatus and what it means for conservation"
+    authors:
+      - family-names: "Durant"
+        given-names: "Sarah M."
+      - family-names: "Mitchell"
+        given-names: "Nicholas"
+      - family-names: "Groom"
+        given-names: "Rosemary"
+      - family-names: "Pettorelli"
+        given-names: "Nathalie"
+      - family-names: "Ipavec"
+        given-names: "Audrey"
+    year: 2017
+    journal: "Proceedings of the National Academy of Sciences"
+    doi: "10.1073/pnas.1611122114"
+    url: "https://doi.org/10.1073/pnas.1611122114"
+  - type: article
+    title: "All roads lead to Iran: Predicting landscape connectivity of the last stronghold for the critically endangered Asiatic cheetah"
+    authors:
+      - family-names: "Moqanaki"
+        given-names: "Ehsan M."
+      - family-names: "Cushman"
+        given-names: "Samuel A."
+    year: 2017
+    journal: "Animal Conservation"
+    doi: "10.1111/acv.12281"
+    url: "https://doi.org/10.1111/acv.12281"
