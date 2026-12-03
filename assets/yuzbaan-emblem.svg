@@ -20,7 +20,7 @@
   <!-- Eyes -->
   <path d="M42 53L51 56L44 59Z" fill="#FBBF24" />
   <path d="M78 53L69 56L76 59Z" fill="#FBBF24" />
-  <!-- Characteristic malar tear marks (خط اشک یوزپلنگ آسیایی) -->
+  <!-- Characteristic malar tear marks -->
   <path d="M47 58C45 65 45.5 73 50 79" stroke="#FBBF24" stroke-width="3.2" stroke-linecap="round" />
   <path d="M73 58C75 65 74.5 73 70 79" stroke="#FBBF24" stroke-width="3.2" stroke-linecap="round" />
   <!-- Nasal bridge & muzzle -->

@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 540" width="1200" height="540" role="img" aria-labelledby="yuzbaan-arch-title yuzbaan-arch-desc">
-  <title id="yuzbaan-arch-title">YuzBaan (یوزبان) v1.0.0 — Scientific Observatory Architecture &amp; Anti-Poaching Geo-Privacy Pipeline</title>
+  <title id="yuzbaan-arch-title">YuzBaan v1.0.0 — Scientific Observatory Architecture &amp; Anti-Poaching Geo-Privacy Pipeline</title>
   <desc id="yuzbaan-arch-desc">Vector architectural schematic of YuzBaan v1.0.0 showing 9 keyless scientific APIs, the Six-Clause Charter &amp; 0.2-degree / EXIF GPS geo-privacy sanitization gate, the three-tier offline PWA &amp; provenance storage engine, and the 8 isolated bilingual React/TypeScript feature modules.</desc>
 
   <defs>
@@ -23,7 +23,7 @@
   <rect x="28" y="22" width="1144" height="72" rx="14" fill="#111926" stroke="#f59e0b" stroke-opacity="0.45" stroke-width="1.4" />
   <circle cx="62" cy="58" r="18" fill="#f59e0b" fill-opacity="0.16" stroke="#f59e0b" stroke-width="1.5" />
   <text x="62" y="63" text-anchor="middle" fill="#fbbf24" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="700">CR</text>
-  <text x="94" y="51" fill="#f8fafc" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="19" font-weight="800">YuzBaan (یوزبان) v1.0.0 — Scientific Data Provenance &amp; Geo-Privacy Architecture</text>
+  <text x="94" y="51" fill="#f8fafc" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="19" font-weight="800">YuzBaan v1.0.0 — Scientific Data Provenance &amp; Geo-Privacy Architecture</text>
   <text x="94" y="74" fill="#94a3b8" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="12.5">Acinonyx jubatus venaticus (Griffith, 1821) • GBIF: 6164720 • IUCN: 220 (CR C2a(i); D) • NCBI: 2714992 • Wikidata: Q278912 • CoL: 5FDDK • iNat: 147527</text>
   <rect x="1018" y="38" width="136" height="36" rx="9" fill="#064e3b" fill-opacity="0.45" stroke="#10b981" stroke-width="1.2" />
   <text x="1086" y="60" text-anchor="middle" fill="#6ee7b7" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700">0% MOCK DATA</text>

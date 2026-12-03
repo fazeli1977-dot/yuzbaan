@@ -1,12 +1,12 @@
 cff-version: 1.2.0
 message: "If you use YuzBaan in conservation research, biodiversity informatics, GIS analysis, or scientific education, please cite both this software observatory and the primary peer-reviewed literature listed in references."
-title: "YuzBaan (یوزبان): Bilingual Offline-Capable Scientific Observatory for the Critically Endangered Asiatic Cheetah (Acinonyx jubatus venaticus)"
+title: "YuzBaan: Scientific Habitat, Telemetry, Genomics & Conservation Observatory for the Critically Endangered Asiatic Cheetah (Acinonyx jubatus venaticus)"
 type: software
 version: "1.0.0"
 date-released: "2026-12-03"
 license: MIT
-repository-code: "https://github.com/fazeli1977-dot/yuzbaan"
-url: "https://yuzbaan.pages.dev"
+repository: "https://github.com/fazeli1977-dot/yuzbaan"
+url: "https://yuzbaan.pages.dev/?lang=en"
 authors:
   - family-names: "Fazeli Sani"
     given-names: "Alireza"
@@ -22,14 +22,14 @@ keywords:
   - "scientific-observatory"
   - "pwa"
 abstract: >-
-  YuzBaan (v1.0.0) is an open-source, bilingual (Persian/English), offline-capable
-  Progressive Web Application (PWA) and conservation informatics observatory dedicated
-  to the Critically Endangered Asiatic cheetah (Acinonyx jubatus venaticus), surviving
-  in the wild exclusively in Iran. Built under a strict Six-Clause Zero Mock Scientific
-  Data Charter, YuzBaan integrates nine keyless authoritative APIs (GBIF, iNaturalist,
-  Crossref, Europe PMC, OpenAlex, Wikidata, Wikimedia Commons, OpenStreetMap Nominatim,
-  and Open-Meteo) with mandatory IUCN SSC anti-poaching spatial coarsening (0.2-degree
-  grid) and EXIF GPS metadata sanitization.
+  YuzBaan (v1.0.0) is a bilingual (English/Persian), offline-capable Progressive
+  Web Application (PWA) and conservation informatics observatory dedicated to the
+  Critically Endangered Asiatic cheetah (Acinonyx jubatus venaticus), surviving
+  in the wild exclusively in Iran. Built under a strict Six-Clause Zero Mock
+  Scientific Data Charter, YuzBaan integrates nine keyless authoritative APIs
+  (GBIF, iNaturalist, Crossref, Europe PMC, OpenAlex, Wikidata, Wikimedia Commons,
+  OpenStreetMap Nominatim, and Open-Meteo) with mandatory IUCN SSC anti-poaching
+  spatial coarsening (0.2-degree grid) and EXIF GPS metadata sanitization.
 references:
   - type: article
     title: "Acinonyx jubatus ssp. venaticus — The IUCN Red List of Threatened Species"
