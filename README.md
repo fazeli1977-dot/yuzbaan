@@ -6,7 +6,7 @@
 
   [![Live Production Observatory](https://img.shields.io/badge/Live_Observatory-yuzbaan.pages.dev-F59E0B?style=for-the-badge&logo=cloudflare&logoColor=white)](https://yuzbaan.pages.dev/?lang=en)
   [![Release v1.0.0](https://img.shields.io/badge/Release-v1.0.0-10B981?style=for-the-badge&logo=github&logoColor=white)](https://github.com/fazeli1977-dot/yuzbaan/releases/tag/v1.0.0)
-  [![Download Android APK](https://img.shields.io/badge/Android_APK-v1.0.0_(4.5_MB)-059669?style=for-the-badge&logo=android&logoColor=white)](https://yuzbaan.pages.dev/downloads/yuzbaan-v1.0.0-android.apk)
+  [![Download Android APK](https://img.shields.io/badge/Android_APK-v1.0.0_%284.5_MB%29-059669?style=for-the-badge&logo=android&logoColor=white)](https://yuzbaan.pages.dev/downloads/yuzbaan-v1.0.0-android.apk)
   [![IUCN Red List](https://img.shields.io/badge/IUCN_Red_List-CR_C2a%28i%29%3B_D-DC2626?style=for-the-badge)](https://doi.org/10.2305/IUCN.UK.2008.RLTS.T220A13035342.en)
   [![Zero Mock Charter](https://img.shields.io/badge/Charter-0%25_Mock_Data-0EA5E9?style=for-the-badge)](#2-the-six-clause-zero-mock-scientific-data-charter)
   <br />
@@ -96,7 +96,7 @@ Comparative autosomal heterozygosity (`Prost et al., 2022`), fecal DNA metabarco
 ### 4.8. Offline-First Field PWA Console & Zero-Location Android Suite
 Deterministic SHA-256 Service Worker shell diagnostics, one-click field snapshot prefetching across all 9 APIs and 6 reserves for disconnected desert expeditions, and zero-permission Android packaging (`ir.yuzbaan.observatory`).
 
-> **Direct Official Android APK (1.0.0):** [**Download via Cloudflare Edge (4.5 MB)**](https://yuzbaan.pages.dev/downloads/yuzbaan-v1.0.0-android.apk) · [**GitHub Release Mirror**](https://github.com/fazeli1977-dot/yuzbaan/releases/download/v1.0.0/yuzbaan-v1.0.0-android.apk)  
+> **Direct Official Android APK (`v1.0.0`):** [**Download via Cloudflare Edge (4.5 MB)**](https://yuzbaan.pages.dev/downloads/yuzbaan-v1.0.0-android.apk) · [**GitHub Release Mirror**](https://github.com/fazeli1977-dot/yuzbaan/releases/download/v1.0.0/yuzbaan-v1.0.0-android.apk)  
 > **Verified SHA-256:** `5cc2db36f0f04639117e92fc5aed1c621c14f6459881920aa8926023991e2606`
 
 ![Offline-First PWA Console & Field Prefetcher](./assets/screenshots/08-pwa-offline-console-light.png)
