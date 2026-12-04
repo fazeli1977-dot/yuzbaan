@@ -1,0 +1,37 @@
+{
+  "title": "YuzBaan: Scientific Habitat, Telemetry, Genomics & Conservation Observatory for the Critically Endangered Asiatic Cheetah (Acinonyx jubatus venaticus)",
+  "upload_type": "software",
+  "description": "<p><strong>YuzBaan</strong> (<em>&ldquo;Guardian of the Cheetah&rdquo;</em>) is a bilingual (English LTR / Persian RTL), offline-capable Progressive Web Application (PWA) and conservation informatics observatory dedicated to the Critically Endangered Asiatic cheetah (<em>Acinonyx jubatus venaticus</em>, IUCN Red List: CR C2a(i); D, CITES Appendix I).</p><p>It unifies nine keyless authoritative scientific APIs (GBIF, iNaturalist, Crossref, Europe PMC, OpenAlex, Wikidata, Wikimedia Commons, OpenStreetMap Nominatim, and Open-Meteo) with strict anti-poaching spatial governance (0.2&deg; coordinate obscuring and EXIF GPS stripping) across Iran&rsquo;s six reference protected habitats.</p><p><strong>Live Observatory:</strong> <a href=\"https://yuzbaan.pages.dev/?lang=en\">https://yuzbaan.pages.dev/?lang=en</a></p>",
+  "creators": [
+    {
+      "name": "Fazeli Sani, Alireza",
+      "affiliation": "Independent Researcher & Software Architect"
+    }
+  ],
+  "keywords": [
+    "Asiatic Cheetah",
+    "Acinonyx jubatus venaticus",
+    "Conservation Informatics",
+    "Wildlife Geo-Privacy",
+    "Biodiversity Observatory",
+    "GBIF",
+    "iNaturalist",
+    "Progressive Web App",
+    "Iran",
+    "IUCN Red List"
+  ],
+  "access_right": "open",
+  "license": "MIT",
+  "related_identifiers": [
+    {
+      "identifier": "https://yuzbaan.pages.dev/?lang=en",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://github.com/fazeli1977-dot/yuzbaan",
+      "relation": "isIdenticalTo",
+      "scheme": "url"
+    }
+  ]
+}
